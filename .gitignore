@@ -1,0 +1,6 @@
+pycache/
+*.py[cod]
+leaderboard.json
+data/
+.vscode/
+.DS_Store
